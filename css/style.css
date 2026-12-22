@@ -91,7 +91,13 @@ background: -moz-linear-gradient(to right, #272727, #000000); /* FF 3.6+ */
   -o-background-size: cover;
   background-size: cover;
 
-    height: 960px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers vertically */
+  align-items: center;     /* Centers horizontally */
+    /*height: 960px;*/
 }
 
 .home h1
