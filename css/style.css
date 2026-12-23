@@ -244,6 +244,15 @@ ul li
     max-height: 80vh;
     overflow-y: auto;
   }
+  .row {
+    flex-direction: column;
+  }
+
+  .row > * {
+    width: 100%;
+    max-width: 100%;
+    flex: none; /* Resets flex-basis/grow/shrink if set on desktop */
+  }
 }
 
   div.box
