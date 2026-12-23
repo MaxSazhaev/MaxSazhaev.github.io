@@ -29,6 +29,11 @@ ul
     margin: 0px !important;
 }
 
+h1, h2, li{
+    padding-bottom: 0.1em;
+  overflow: hidden
+}
+
 nav.navbar{
     -webkit-transition: all 0.4s ease;
     transition: all 0.4s ease;
@@ -180,6 +185,7 @@ padding-top: 5%;
 
 .projects h1
 {
+    
     color: black;
     font-weight: bold;
     text-shadow:
