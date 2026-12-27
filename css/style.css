@@ -4,7 +4,7 @@
     padding: 0;
     color: white;
     box-sizing: border-box;
-    overflow-x: hidden;
+    overflow-x: visible;
 }
 
 body
@@ -251,9 +251,13 @@ ul li
 
 /* New layout for mobile navigation */
   @media (max-width: 767.98px) {
+    *,html
+{
+overflow-x: hidden;
+}
   .navbar-collapse {
     max-height: 80vh;
-    /*overflow-y: auto; */
+    
   }
   .row {
     flex-direction: column;
